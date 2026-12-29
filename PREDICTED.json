@@ -1,0 +1,28 @@
+{
+  "handle": "ayu-crypto-bot",
+  "order": {
+    "client_order_id": "mf1:vujmykzc6nlkob5u5jofstgpqo4cyozr2vm7fkvh",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_7dlwc432fiioyl3u5ubijieree",
+    "body_hash": "ee3891c0e76e033dcad9f88c65592e12cfc05a96c50063edc5743ffe63790054",
+    "client_order_id": "mf1:vujmykzc6nlkob5u5jofstgpqo4cyozr2vm7fkvh",
+    "commitment": "12ec0bfb4332f603e451e315129e30912022519f57620933e37bc25ed7195082",
+    "event_seq": 6883823,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_yr4ssx6cgpub3lr6lypncjstvy",
+    "seq": 1,
+    "server_time": "2026-12-29T17:39:04.448502Z",
+    "signature": "C2IUS8jtjn7i4GUxOWVaYkjSO+34hZxRVahp0YK9gsQdp59WHMhC3+lWJhw0MNXdUNg3+bfJFFzt9cdTTiN+Ag==",
+    "version": 1
+  }
+}

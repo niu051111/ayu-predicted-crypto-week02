@@ -1,0 +1,4 @@
+.env
+*.key
+state.json
+__pycache__/
